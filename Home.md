@@ -98,8 +98,8 @@ containing the following 3 files genrated by SysPy:
 
 - HAL_FSM.vhd (VHDL description of the FSM)
 - HAL_FSM.xml (IP-XACT XML model of the design file)
-- SysPy_ISE_script.tcl (Tcl script that can be used to create a project in 
-                        Xilinx ISE)
+- SysPy_ISE_script.tcl (Tcl script that can be used to create a project in Xilinx ISE)
+
 ***************
 
 Standalone tools			
