@@ -69,7 +69,7 @@ GCC compilers are required in case of processor-centric designs. SciPy and
 matplotlib libraries are required in case of system modelling and verification
 activities.
 
-SysPy main directory + design example
+### SysPy main directory + design example
 ***************
 The main directory containing all the tool's Python code is the "SysPy_ver"
 folder. You can place this folder in any path in your system. A configuration
@@ -102,7 +102,7 @@ containing the following 3 files genrated by SysPy:
 
 ***************
 
-Standalone tools			
+### Standalone tools			
 ***************			
 -In the "tools" directory standalone Python code is included used within SysPy.
 
@@ -114,7 +114,7 @@ Standalone tools
  fixed point representation.
 ***************
 
-Populating instructions
+### Populating instructions
 ***************
 The repository of the project is hosted in GitHub. use the following command suquence
 to get the latest release (tag: SysPy_v0.5_20150602_2)
